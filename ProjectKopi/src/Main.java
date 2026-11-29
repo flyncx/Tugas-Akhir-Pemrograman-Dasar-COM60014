@@ -67,6 +67,7 @@ public class Main {
         System.out.printf("1. Buat Pesanan\n");
         System.out.printf("2. Cetak Antrean\n");
         System.out.printf("3. Buat Kopi\n");
+        System.out.printf("4. Cetak Laporan\n");
     }
 
     private static void cetakKonfirmasi(Scanner scanner){
